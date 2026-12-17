@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102c3e">
+<title>Smart Smash support</title>
+<link rel="icon" type="image/png" href="../../privacy-icon.png">
+<link rel="canonical" href="https://ahmad-abusaloum.github.io/smartsmash/en/support/">
+<link rel="alternate" hreflang="ar" href="https://ahmad-abusaloum.github.io/smartsmash/support/">
+<link rel="alternate" hreflang="en" href="https://ahmad-abusaloum.github.io/smartsmash/en/support/">
+<style>
+:root {
+  --paper:#fbf8ef;
+  --ink:#142f40;
+  --sea:#00615d;
+  --deep:#102c3e;
+  --gold:#ffcc4a;
+  --line:#d7decf;
+  --pad:clamp(1.15rem,5vw,3.5rem);
+  color-scheme:light;
+}
+* { box-sizing:border-box }
+body { background:var(--paper); color:var(--ink); margin:0; font:1.08rem/1.7 system-ui,sans-serif }
+[lang=ar] { font-family:Tahoma,Arial,sans-serif; line-height:1.94 }
+a { color:var(--sea); text-underline-offset:.25em; text-decoration-thickness:.08em }
+a:hover { text-decoration-thickness:.16em }
+a:focus-visible { outline:3px solid #c4511c; outline-offset:4px }
+.skip { position:absolute; inset-block-start:-10rem; padding:.65rem 1.5rem; color:var(--sea); background:white }
+.skip:focus { inset-block-start:0; z-index:1 }
+.mast,header { color:white; background:var(--deep) }
+.bar,.layout,.banner { width:min(100%,69rem); margin:auto; padding-inline:var(--pad) }
+.bar { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; justify-content:space-between; padding-block:.85rem }
+.bar strong { font:italic 900 1.22rem/1 system-ui,sans-serif; letter-spacing:-.045em }
+.bar span { color:var(--gold) }
+.bar nav { display:flex; gap:.5rem }
+.bar a { color:white; display:grid; place-items:center; min-height:44px; padding:.25rem 1rem; font-weight:bold; font-size:1rem; text-decoration:none; border:1px solid #90b6bd; border-radius:1.5rem }
+.bar a:hover,.bar a:focus-visible { color:var(--deep); background:var(--gold) }
+header { border-block-end:5px solid var(--gold) }
+.banner { display:flex; align-items:center; gap:clamp(1rem,3vw,2rem); padding-block:clamp(1.5rem,4vw,3rem) clamp(2rem,5vw,4rem) }
+img { border-radius:24%; box-shadow:0 0 0 1px #ffffff40,0 .55rem 1rem #0002; flex:none }
+h1 { margin:0; font-size:clamp(1.8rem,4.25vw,3.1rem); letter-spacing:-.045em; line-height:1.18 }
+[lang=ar] h1 { letter-spacing:normal; line-height:1.4 }
+.dates { margin-block-start:.85rem; display:flex; flex-wrap:wrap; gap:.35rem 1.45rem; color:#c7e3e5; font-size:.93rem; line-height:1.55 }
+.dates span:last-child { color:var(--gold) }
+.layout { display:grid; grid-template-columns:minmax(10rem,1fr) minmax(0,3.35fr); gap:clamp(2rem,6vw,5rem); padding-block:2.8rem 4rem }
+.layout nav { align-self:start; position:sticky; inset-block-start:2rem; font-size:1rem }
+.layout nav p { margin:0 0 .9rem; font-weight:700; color:#52656a }
+.layout nav ul { list-style:none; padding:0; margin:0; border-inline-start:2px solid var(--line) }
+.layout nav a { display:block; font-weight:600; padding:.48rem 1rem; min-block-size:44px; text-decoration:none; border-inline-start:3px solid transparent; margin-inline-start:-2px }
+.layout nav a:hover,.layout nav a:focus-visible { border-color:var(--sea); color:var(--ink); background:#e7efea }
+.copy { min-width:0; overflow-wrap:anywhere }
+h2 { margin:0 0 .75rem; color:var(--sea); font-size:clamp(1.35rem,2.45vw,1.7rem); line-height:1.38 }
+p { margin:0 0 1rem }
+p:last-child { margin-block-end:0 }
+section { border-block-end:1px solid var(--line); padding-block:2rem; scroll-margin-block-start:2rem }
+section:first-child { padding-block-start:0 }
+section:target h2 { text-decoration:underline var(--gold) .16em; text-underline-offset:.21em }
+.mail { display:inline-block; max-width:100%; border:1px solid #93c9bd; padding:.52rem 1rem; font:600 1rem/1.65 system-ui,sans-serif; border-radius:.8rem; background:#e0f1e8 }
+.mail:hover { color:white; background:var(--sea) }
+footer { padding-block-start:2rem }
+footer ul { margin:0 0 1rem; padding-inline-start:1.2rem }
+footer li { padding-block:.28rem }
+footer p { color:#41565f; font-size:1rem }
+@media (max-width:48rem), (max-height:36rem) {
+  .layout { display:block; padding-block:1.4rem 2.5rem }
+  .layout nav { position:static; margin-block-end:1.5rem; font-size:.94rem }
+  .layout nav p { margin-block-end:.2rem }
+  .layout nav ul { display:flex; flex-wrap:wrap; gap:0 1.2rem; border:0 }
+  .layout nav a { padding:.4rem 0; border:0; margin:0; text-decoration:underline }
+  .banner { align-items:flex-start }
+  img { width:5rem; height:5rem }
+}
+@media (max-width:32rem) {
+  body { font-size:1rem }
+  .bar strong { font-size:1.08rem }
+  .banner { display:block; padding-block:1.2rem 1.55rem }
+  img { width:4rem; height:4rem; margin-block-end:.55rem }
+  .dates { display:grid; gap:.15rem; font-size:.9rem }
+  .mail { font-size:.95rem; padding-inline:.75rem }
+  section { padding-block:1.65rem }
+}
+@media print {
+  .layout { display:block; padding-block:1rem }
+  .layout nav,.bar,.skip,footer>a,img { display:none }
+  header,.dates,.dates span:last-child { background:white; color:black }
+  .banner { padding-block:1rem }
+  h2 { break-after:avoid }
+  section { break-inside:avoid; padding-block:1rem }
+}
+table { width:100%; border-collapse:collapse; font-size:1rem; text-align:start; overflow-wrap:normal }
+caption { padding-block:.45rem; font-weight:bold; text-align:start; color:var(--sea) }
+th,td { text-align:start; padding:.65rem .8rem; border-bottom:1px solid var(--line) }
+thead { background:var(--deep); color:white }
+tr>*:nth-child(2) { text-align:center; max-width:9rem }
+tbody th { color:var(--sea) }
+tbody tr:nth-child(odd) { background:#e7efea }
+footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; padding-block-start:1.4rem }
+@media(max-width:32rem) {
+  table { font-size:.94rem }
+  th,td { padding:.55rem .32rem }
+  tr>*:nth-child(2) { max-width:5.8rem }
+}
+</style>
+</head>
+<body id="top">
+<a href="#help" class="skip">Skip to help</a>
+<div class="mast"><div class="bar">
+<strong lang="en" dir="ltr">SMART <span>SMASH</span></strong>
+<nav aria-label="Language"><a href="../../support/" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav>
+</div></div>
+<main id="help">
+<header><div class="banner">
+<img alt="" width="112" height="112" src="../../privacy-icon.png">
+<div><h1>Smart Smash support</h1><div class="dates"><span>Help with the game on Android, iPhone and iPad</span></div></div>
+</div></header>
+<div class="layout">
+<nav aria-label="Help topics"><p>Help topics</p><ul>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#play">Taking a shot</a></li>
+<li><a href="#stars">Stars and stages</a></li>
+<li><a href="#challenges">Challenges</a></li>
+<li><a href="#rewards">Hints and ads</a></li>
+<li><a href="#device">Performance</a></li>
+<li><a href="#save">Saved progress</a></li>
+</ul></nav>
+<div class="copy">
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Email the developer</h2>
+<p>Tell Ahmad Abu Saloum what happened and how to repeat it. Include the stage and level if you know them, and whether you play on Android, iPhone or iPad. Leave out personal details, passwords and device IDs.</p>
+<a class="mail" href="mailto:ahmad.abusal3om@gmail.com"><bdi dir="ltr">ahmad.abusal3om@gmail.com</bdi></a>
+</section>
+<section id="play" aria-labelledby="play-title">
+<h2 id="play-title">How do I clear a table?</h2>
+<p>Touch the play area, slide to aim and lift your finger to fire. A quick tap fires too. Try hitting the cup holding up a shelf to bring several items down together.</p>
+<p>Damage every item or knock it off the table. If a book slides but stays intact on the table, you still need to hit it. Check the counter for items left.</p>
+<p>You can shoot again as soon as the launcher reloads. After your last ball, give falling pieces a moment to count toward your result.</p>
+</section>
+<section id="stars" aria-labelledby="stars-title">
+<h2 id="stars-title">Why is the next stage locked?</h2>
+<p>Earn at least one star to open the next level. Collect 22 of the 30 stars in your current stage to unlock the next stage.</p>
+<p>Replay levels where you earned one or two stars. Clear the table in fewer shots to improve your best result. Clearing it in a single shot earns a crown.</p>
+</section>
+<section id="challenges" aria-labelledby="challenges-title">
+<h2 id="challenges-title">How do I unlock the challenges?</h2>
+<p>The Daily puzzle opens when you unlock stage 2. Clear the table in one shot. You can retry for free.</p>
+<p>Triple Play counts different campaign levels you’ve cleared. Each mode has three tables and pays its coin reward once per day, on your first win in that mode.</p>
+<table><caption>Triple Play</caption><thead><tr><th scope="col">Mode</th><th scope="col">Levels cleared</th><th scope="col">Shots</th></tr></thead><tbody><tr><th scope="row">Classic</th><td>3</td><td>8 balls shared across all three tables</td></tr><tr><th scope="row">Sniper</th><td>10</td><td>1 shot per table</td></tr><tr><th scope="row">Elite</th><td>25</td><td>A shared supply with no spare balls</td></tr></tbody></table>
+</section>
+<section id="rewards" aria-labelledby="rewards-title">
+<h2 id="rewards-title">Why can’t I watch a video?</h2>
+<p>Campaign videos can give you a hint while aiming or one extra ball after a loss if you cleared at least one item. Each option is available once per attempt. The daily challenges use starter equipment and have no video assists.</p>
+<p>If you see “No ad available”, check your connection or try again later. You can keep playing offline. To review your ad preferences, open Settings and select Ad choices when available.</p>
+</section>
+<section id="device" aria-labelledby="device-title">
+<h2 id="device-title">What if the game stutters or freezes?</h2>
+<p>In Settings, set Graphics quality to Medium or Low and Frame rate to 30. If the game stops responding, close it and reopen it. Check your app store for an update.</p>
+</section>
+<section id="save" aria-labelledby="save-title">
+<h2 id="save-title">Can I recover my progress?</h2>
+<p>Stars, coins and equipment are saved on your device. Smart Smash has no account or cloud save. If progress is missing, reopen the game on the original device and check Stages.</p>
+<p>Avoid deleting the app or clearing its data while troubleshooting. This can erase your save. An existing device backup may help, but the developer cannot restore your progress remotely.</p>
+</section>
+<footer><a href="../privacy/">Privacy policy</a><a href="#top">Back to top ↑</a></footer>
+</div></div>
+</main>
+</body>
+</html>
